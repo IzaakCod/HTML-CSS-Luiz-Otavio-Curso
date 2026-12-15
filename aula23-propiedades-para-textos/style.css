@@ -1,0 +1,14 @@
+p{
+/* Tamanho da letra*/font-size: 20px;
+/* Estilo da letra*/font-style: italic;
+/* Fonte da letra*/font-weight: bold;
+/* Direção do texto*/direction: ltr;
+/* Espaçamento entre a letras*/ letter-spacing: 1px;
+/* Espaçamento entre as palavras*/ word-spacing: 5px;
+/*Altura da linha*/ line-height: 25px;
+/*Alinhamento do texto*/ text-align: center;
+/* text-decoration: overline; */
+/* text-indent: 50px; */
+/*Coloca sobre n texto*/text-shadow: -1px -1px 1px red;
+/*Deixa letras maiúsculas ou minúsculas*/text-transform: capitalize;
+}
